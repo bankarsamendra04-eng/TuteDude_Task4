@@ -65,4 +65,4 @@ Task 4/
 - Learned how to style images with `object-fit: cover` and buttons with CSS linear gradients and hover states.
 
 ## 12. Author
-Sam
+Samendra Bankar
